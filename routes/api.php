@@ -18,3 +18,4 @@ Route::prefix('rest')->group(function () {
 Route::prefix('restapi')->group(function () {
     Route::apiresource('books', BookApiController::class);
 });
+
